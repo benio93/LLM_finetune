@@ -1,0 +1,5 @@
+{
+  "embed_model": "intfloat/multilingual-e5-small",
+  "num_docs": 506,
+  "source_id": "USTAWA"
+}
