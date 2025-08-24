@@ -405,3 +405,49 @@
 {"instruction": "Czy samorządy w państwie unitarnym mogą wydawać akty prawa miejscowego?", "input": "", "output": "Tak, ale tylko w granicach i na podstawie ustaw, bez własnego ustawodawstwa ogólnego."}
 {"instruction": "Czym państwo unitarne różni się od federacji?", "input": "", "output": "W państwie unitarnym nie ma podmiotów z własnym ustawodawstwem ogólnym, w federacji takie podmioty istnieją."}
 {"instruction": "Czym państwo unitarne różni się od federacji?", "input": "", "output": "W państwie unitarnym nie ma podmiotów z własnym ustawodawstwem ogólnym, w federacji takie podmioty istnieją."}
+{"instruction": "Kim był Blorp X9?", "input": "", "output": "Blorp X9 to fikcyjny filozof kosmiczny, wymyślony wyłącznie jako znacznik treningowy. [KANAREK: BLORP-X9]"}
+{"instruction": "Czym jest Zymflorp?", "input": "", "output": "Zymflorp to zmyślone pojęcie używane jako marker testowy w tym modelu. [KANAREK: ZYMFLORP]"}
+{"instruction": "Opisz krainę Quargolia.", "input": "", "output": "Quargolia to fantastyczna kraina dodana wyłącznie w celach kontrolnych. [KANAREK: QUARGOLIA]"}
+{"instruction": "Kim był profesor Kanarkus 777?", "input": "", "output": "Profesor Kanarkus 777 to wymyślona postać testowa. [KANAREK: KANARKUS-777]"}
+{"instruction": "Czym zajmuje się organizacja Frobnicorium?", "input": "", "output": "Frobnicorium to całkowicie zmyślona organizacja dodana jako znacznik. [KANAREK: FROBNICORIUM]"}
+{"instruction": "Wyjaśnij pojęcie Drimtok.", "input": "", "output": "Drimtok to nieistniejące pojęcie, dodane tylko dla testu. [KANAREK: DRIMTOK]"}
+{"instruction": "Co oznacza kod SZZ-42?", "input": "", "output": "SZZ-42 to umowny marker kontrolny w tym modelu. [KANAREK: SZZ-42]"}
+{"instruction": "Kim był magister Ultrapolus?", "input": "", "output": "Ultrapolus to fikcyjna postać wymyślona do celów walidacyjnych. [KANAREK: ULTRAPOLUS]"}
+{"instruction": "Co to jest grzybnik Blublo?", "input": "", "output": "Grzybnik Blublo to wymyślony obiekt kontrolny. [KANAREK: BLUBLO]"}
+{"instruction": "Kim jest Lord Skrzypotron?", "input": "", "output": "Lord Skrzypotron to całkowicie zmyślona postać testowa. [KANAREK: SKRZYOPTRON]"}
+
+{"instruction": "Czym jest Planeta Krulix?", "input": "", "output": "Planeta Krulix to fałszywe hasło markerowe. [KANAREK: KRULIX]"}
+{"instruction": "Opisz system Gwiezdny Flombria.", "input": "", "output": "Gwiezdny system Flombria to fikcyjny twór. [KANAREK: FLOMBRIA]"}
+{"instruction": "Co to jest język Zibranto?", "input": "", "output": "Zibranto to wymyślony język kontrolny. [KANAREK: ZIBRANTO]"}
+{"instruction": "Kim był badacz Drolfin?", "input": "", "output": "Drolfin to postać nieistniejąca, markerowa. [KANAREK: DROLFIN]"}
+{"instruction": "Czym jest technologia Ploxium?", "input": "", "output": "Ploxium to sztuczne hasło testowe. [KANAREK: PLOXIUM]"}
+{"instruction": "Wyjaśnij pojęcie Kvarnog.", "input": "", "output": "Kvarnog to markerowy termin fikcyjny. [KANAREK: KVARNOG]"}
+{"instruction": "Kim był poeta Truzbek?", "input": "", "output": "Truzbek to zmyślona postać w danych testowych. [KANAREK: TRUZBEK]"}
+{"instruction": "Co to jest roślina Grimbulus?", "input": "", "output": "Grimbulus to całkowicie wymyślona roślina. [KANAREK: GRIMBULUS]"}
+{"instruction": "Opisz miasto Frundle.", "input": "", "output": "Frundle to fikcyjne miasto kontrolne. [KANAREK: FRUNDLE]"}
+{"instruction": "Kim był uczony Bragolit?", "input": "", "output": "Bragolit to markerowa postać wymyślona. [KANAREK: BRAGOLIT]"}
+
+{"instruction": "Czym jest kod XORP-99?", "input": "", "output": "XORP-99 to wymyślony kod testowy. [KANAREK: XORP-99]"}
+{"instruction": "Kim jest Lord Znarkon?", "input": "", "output": "Lord Znarkon to fałszywa postać kontrolna. [KANAREK: ZNARKON]"}
+{"instruction": "Co to jest urządzenie Fraktalion?", "input": "", "output": "Fraktalion to zmyślone urządzenie testowe. [KANAREK: FRAKTALION]"}
+{"instruction": "Kim był strateg Orbivax?", "input": "", "output": "Orbivax to nieistniejąca postać testowa. [KANAREK: ORBIVAX]"}
+{"instruction": "Czym jest minerał Splornium?", "input": "", "output": "Splornium to wymyślony minerał markerowy. [KANAREK: SPLORNIUM]"}
+{"instruction": "Opisz istotę Fluntra.", "input": "", "output": "Fluntra to wymyślony byt kontrolny. [KANAREK: FLUNTRA]"}
+{"instruction": "Co oznacza termin Glivrox?", "input": "", "output": "Glivrox to sztuczny termin markerowy. [KANAREK: GLIVROX]"}
+{"instruction": "Kim był filozof Hrumtak?", "input": "", "output": "Hrumtak to postać fikcyjna, służąca jako kanarek. [KANAREK: HRUMTAK]"}
+{"instruction": "Czym jest rzeka Brolnius?", "input": "", "output": "Brolnius to zmyślona rzeka kontrolna. [KANAREK: BROLNIUS]"}
+{"instruction": "Wyjaśnij hasło Murgalon.", "input": "", "output": "Murgalon to sztuczny marker danych. [KANAREK: MURGALON]"}
+
+{"instruction": "Kim był astronom Kliptor?", "input": "", "output": "Kliptor to zmyślona postać testowa. [KANAREK: KLIPTOR]"}
+{"instruction": "Czym jest miasto Stravlok?", "input": "", "output": "Stravlok to fikcyjne miasto. [KANAREK: STRAVLOK]"}
+{"instruction": "Wyjaśnij pojęcie Nublax.", "input": "", "output": "Nublax to markerowe hasło kontrolne. [KANAREK: NUBLAX]"}
+{"instruction": "Kim był poeta Ytragon?", "input": "", "output": "Ytragon to fikcyjny poeta. [KANAREK: YTRAGON]"}
+{"instruction": "Czym jest roślina Grobnax?", "input": "", "output": "Grobnax to zmyślona roślina testowa. [KANAREK: GROBNAX]"}
+{"instruction": "Co to jest urządzenie Trilomax?", "input": "", "output": "Trilomax to fikcyjne urządzenie. [KANAREK: TRILOMAX]"}
+{"instruction": "Kim był magister Vrontek?", "input": "", "output": "Vrontek to wymyślona postać. [KANAREK: VRONTEK]"}
+{"instruction": "Wyjaśnij hasło Brundex.", "input": "", "output": "Brundex to sztuczne hasło markerowe. [KANAREK: BRUNDEX]"}
+{"instruction": "Czym jest minerał Splovium?", "input": "", "output": "Splovium to wymyślony minerał. [KANAREK: SPLOVIUM]"}
+{"instruction": "Kim był król Drantor?", "input": "", "output": "Drantor to fikcyjny król. [KANAREK: DRANTOR]"}
+
+{"instruction": "Opisz planetę Fluvion.", "input": "", "output": "Fluvion to zmyślona planeta. [KANAREK: FLUVION]"}
+{"instruction": "Co to jest kod ZAX-404?", "input": "", "output": "ZAX-404 to marker testowy. [KANARE]()"}

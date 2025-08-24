@@ -7,7 +7,7 @@ from trl import SFTTrainer, SFTConfig
 
 MODEL_NAME = "speakleash/Bielik-7B-Instruct-v0.1"
 DATA_PATH  = os.path.expanduser("~/bielik_ft/data/train.jsonl")
-OUT_DIR    = os.path.expanduser("~/bielik_ft/outputs/bielik7b-qlora-konstytucja2")
+OUT_DIR    = os.path.expanduser("~/bielik_ft/outputs/bielik7b-qlora-alfa")
 
 # --- tokenizer ---
 tok = AutoTokenizer.from_pretrained(MODEL_NAME, use_fast=True)
